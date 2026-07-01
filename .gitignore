@@ -1,0 +1,22 @@
+# .gitignore — a list of files/patterns Git should IGNORE (never track or upload).
+# Handy for junk files, secrets, and things that don't belong in a repo.
+# Lines starting with # are comments.
+
+# --- macOS junk ---
+.DS_Store
+.AppleDouble
+Icon?
+
+# --- Editor/temp files ---
+*.swp
+*~
+.vscode/
+
+# --- Secrets (NEVER commit passwords, tokens, or keys) ---
+*.env
+secrets.txt
+*.key
+
+# --- Try it: uncomment the next line, then create a file called "ignore-me.txt".
+# Run `git status` and watch Git pretend it doesn't exist!
+# ignore-me.txt
